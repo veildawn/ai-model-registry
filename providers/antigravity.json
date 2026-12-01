@@ -458,9 +458,9 @@
     {
       "model": "gemini-4-argon",
       "pricing_style": "openai",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
-      "cache_read_per_1m": 0.1,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
+      "cache_read_per_1m": 0.2,
       "cache_write_per_1m": 0,
       "input_modalities": [
         "text",
@@ -482,9 +482,9 @@
     {
       "model": "gemini-4-carbon",
       "pricing_style": "openai",
-      "prompt_per_1m": 2,
-      "completion_per_1m": 10,
-      "cache_read_per_1m": 0.1,
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
+      "cache_read_per_1m": 0.2,
       "cache_write_per_1m": 0,
       "audio_in_per_1m": 0,
       "audio_out_per_1m": 0,

@@ -165,8 +165,7 @@
       "cache_write_per_1m": 3.75,
       "input_modalities": [
         "text",
-        "image",
-        "pdf"
+        "image"
       ],
       "source": "vendor-api",
       "context_window": 200000,
