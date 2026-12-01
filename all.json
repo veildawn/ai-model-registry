@@ -571,9 +571,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 1.25,
-          "completion_per_1m": 10,
-          "cache_read_per_1m": 0.125,
+          "prompt_per_1m": 0.75,
+          "completion_per_1m": 3.75,
+          "cache_read_per_1m": 0.075,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -4743,10 +4743,10 @@
         {
           "model": "gpt-5.6",
           "pricing_style": "openai",
-          "prompt_per_1m": 4,
-          "completion_per_1m": 20,
-          "cache_read_per_1m": 0.4,
-          "cache_write_per_1m": 5,
+          "prompt_per_1m": 5,
+          "completion_per_1m": 30,
+          "cache_read_per_1m": 0.5,
+          "cache_write_per_1m": 6.25,
           "input_modalities": [
             "text",
             "image"
@@ -4806,10 +4806,10 @@
         {
           "model": "gpt-5.6-sol",
           "pricing_style": "openai",
-          "prompt_per_1m": 4,
-          "completion_per_1m": 20,
-          "cache_read_per_1m": 0.4,
-          "cache_write_per_1m": 5,
+          "prompt_per_1m": 5,
+          "completion_per_1m": 30,
+          "cache_read_per_1m": 0.5,
+          "cache_write_per_1m": 6.25,
           "input_modalities": [
             "text",
             "image"
@@ -6088,9 +6088,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 1.25,
-          "completion_per_1m": 10,
-          "cache_read_per_1m": 0.125,
+          "prompt_per_1m": 0.75,
+          "completion_per_1m": 3.75,
+          "cache_read_per_1m": 0.075,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -8086,10 +8086,10 @@
         {
           "model": "gpt-5.6-sol",
           "pricing_style": "openai",
-          "prompt_per_1m": 4,
-          "completion_per_1m": 20,
-          "cache_read_per_1m": 0.4,
-          "cache_write_per_1m": 5,
+          "prompt_per_1m": 5,
+          "completion_per_1m": 30,
+          "cache_read_per_1m": 0.5,
+          "cache_write_per_1m": 6.25,
           "input_modalities": [
             "text",
             "image"
@@ -13506,6 +13506,28 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "amazon/ergo-1.0",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.0,
+          "completion_per_1m": 3.0,
+          "cache_read_per_1m": 0.03,
+          "cache_write_per_1m": 1.25,
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "effort_levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "amazon/nova-2-lite",
           "pricing_style": "openai",
           "prompt_per_1m": 0.33,
@@ -15353,9 +15375,9 @@
         {
           "model": "deepseek/deepseek-v4.1-flash-1017-ultrafast",
           "pricing_style": "openai",
-          "prompt_per_1m": 2.4,
-          "completion_per_1m": 9.6,
-          "cache_read_per_1m": 0.048,
+          "prompt_per_1m": 1.2,
+          "completion_per_1m": 4.8,
+          "cache_read_per_1m": 0.024,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
           "context_window": 1048576,
@@ -15726,30 +15748,6 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
-          "model": "google/gemini-2.5-flash-batch",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.15,
-          "completion_per_1m": 1.25,
-          "cache_read_per_1m": 0.03,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 1000000,
-          "output_ceiling": 64000,
-          "input_modalities": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "effort_levels": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ],
-          "surface": "chat",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
           "model": "google/gemini-2.5-flash-image",
           "pricing_style": "openai",
           "prompt_per_1m": 0.3,
@@ -15828,29 +15826,6 @@
           "pricing_style": "openai",
           "prompt_per_1m": 1.25,
           "completion_per_1m": 10.0,
-          "cache_read_per_1m": 0.125,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 1048576,
-          "output_ceiling": 65535,
-          "input_modalities": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "effort_levels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "surface": "chat",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
-          "model": "google/gemini-2.5-pro-batch",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.625,
-          "completion_per_1m": 5.0,
           "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
@@ -16379,9 +16354,9 @@
         {
           "model": "google/gemini-4-argon",
           "pricing_style": "openai",
-          "prompt_per_1m": 2.0,
-          "completion_per_1m": 10.0,
-          "cache_read_per_1m": 0.1,
+          "prompt_per_1m": 4.0,
+          "completion_per_1m": 20.0,
+          "cache_read_per_1m": 0.2,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
           "context_window": 1000000,
@@ -16403,9 +16378,9 @@
         {
           "model": "google/gemini-4-carbon",
           "pricing_style": "openai",
-          "prompt_per_1m": 2.0,
-          "completion_per_1m": 10.0,
-          "cache_read_per_1m": 0.1,
+          "prompt_per_1m": 4.0,
+          "completion_per_1m": 20.0,
+          "cache_read_per_1m": 0.2,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
           "context_window": 1000000,
@@ -17091,6 +17066,22 @@
         },
         {
           "model": "liquid/d1.2-ultra",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.042,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 65536,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "surface": "decision",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "liquid/d1.3-ultra",
           "pricing_style": "openai",
           "prompt_per_1m": 0.042,
           "completion_per_1m": 0.0,
@@ -18301,41 +18292,9 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
-          "model": "nace-ai/drex-max-finance",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.03,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 262144,
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "surface": "decision",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
-          "model": "nace-ai/drex-max-v1.1",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.03,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 262144,
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "surface": "decision",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
           "model": "nace-ai/drex-max-v1.2",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.03,
+          "prompt_per_1m": 0.04,
           "completion_per_1m": 0.0,
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
@@ -20274,34 +20233,6 @@
           }
         },
         {
-          "model": "openai/gpt-image-1-mini",
-          "pricing_style": "openai",
-          "prompt_per_1m": 2.0,
-          "completion_per_1m": 8.0,
-          "cache_read_per_1m": 0.2,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "input_modalities": [
-            "text"
-          ],
-          "surface": "image",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
-          "model": "openai/gpt-image-1.5",
-          "pricing_style": "openai",
-          "prompt_per_1m": 5.0,
-          "completion_per_1m": 32.0,
-          "cache_read_per_1m": 1.25,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "input_modalities": [
-            "text"
-          ],
-          "surface": "image",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
           "model": "openai/gpt-image-2",
           "pricing_style": "openai",
           "prompt_per_1m": 5.0,
@@ -21442,6 +21373,22 @@
           "source": "vendor-api",
           "context_window": 1000000,
           "output_ceiling": 1000,
+          "input_modalities": [
+            "text"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "scaledown/toolcall",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "free": true,
+          "context_window": 1000000,
           "input_modalities": [
             "text"
           ],
@@ -23137,9 +23084,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 1.25,
-          "completion_per_1m": 10,
-          "cache_read_per_1m": 0.125,
+          "prompt_per_1m": 0.75,
+          "completion_per_1m": 3.75,
+          "cache_read_per_1m": 0.075,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
