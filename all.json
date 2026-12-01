@@ -571,9 +571,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.25,
+          "completion_per_1m": 10,
+          "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -6088,9 +6088,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.25,
+          "completion_per_1m": 10,
+          "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -9056,6 +9056,31 @@
       "name": "opencode-go",
       "display_name": "OpenCode Go",
       "models": [
+        {
+          "model": "beam-contributor",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0,
+          "completion_per_1m": 0,
+          "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "source": "manual",
+          "context_window": 1048576,
+          "input_modalities": [
+            "text"
+          ],
+          "effort_levels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "surface": "chat",
+          "output_ceiling": 131072
+        },
         {
           "model": "beam-free",
           "pricing_style": "openai",
@@ -23084,9 +23109,9 @@
         {
           "model": "gemini-2.5-pro",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.25,
+          "completion_per_1m": 10,
+          "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
