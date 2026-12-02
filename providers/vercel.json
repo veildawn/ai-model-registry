@@ -718,10 +718,11 @@
         "text"
       ],
       "effort_levels": [
-        "none",
         "low",
         "medium",
-        "high"
+        "high",
+        "xhigh",
+        "max"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
@@ -8375,12 +8376,11 @@
     {
       "model": "reflection/beam",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.0,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": 0.0,
+      "prompt_per_1m": 0.125,
+      "completion_per_1m": 0.4,
+      "cache_read_per_1m": 0.015,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
-      "free": true,
       "context_window": 1048576,
       "output_ceiling": 131072,
       "input_modalities": [
@@ -8397,7 +8397,7 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "reflection/beam-free",
+      "model": "reflection/beam-contributor",
       "pricing_style": "openai",
       "prompt_per_1m": 0.0,
       "completion_per_1m": 0.0,
@@ -10049,6 +10049,28 @@
       "source": "vendor-api",
       "context_window": 1000000,
       "output_ceiling": 131072,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "zai/glm-5.4",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "cache_read_per_1m": 0.14,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 1048576,
+      "output_ceiling": 262144,
       "input_modalities": [
         "text",
         "image"
