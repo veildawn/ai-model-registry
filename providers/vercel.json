@@ -2483,11 +2483,11 @@
       "pricing_style": "openai",
       "prompt_per_1m": 0.3,
       "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.006,
+      "cache_read_per_1m": 0.007,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1048576,
-      "output_ceiling": 1048576,
+      "output_ceiling": 32768,
       "input_modalities": [
         "text",
         "image",
@@ -2908,6 +2908,38 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "fish-audio/s3-pro",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "tts_per_1m_chars": 0.0,
+      "source": "vendor-api",
+      "free": true,
+      "input_modalities": [
+        "text"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "fish-audio/s3-pro-free",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "tts_per_1m_chars": 0.0,
+      "source": "vendor-api",
+      "free": true,
+      "input_modalities": [
+        "text"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "fish-audio/transcribe-1",
       "pricing_style": "openai",
       "prompt_per_1m": 0.0001,
@@ -2916,6 +2948,22 @@
       "cache_write_per_1m": 0.0,
       "asr_per_second": 0.0001,
       "source": "vendor-api",
+      "input_modalities": [
+        "audio"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "fish-audio/transcribe-2-pro",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "asr_per_second": 0.0,
+      "source": "vendor-api",
+      "free": true,
       "input_modalities": [
         "audio"
       ],
@@ -4772,6 +4820,22 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "microsoft/mai-transcribe-2.5",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "asr_per_second": 2.778e-05,
+      "source": "vendor-api",
+      "free": true,
+      "input_modalities": [
+        "audio"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "microsoft/mai-voice-2",
       "pricing_style": "openai",
       "prompt_per_1m": 22.0,
@@ -4978,6 +5042,30 @@
       "source": "vendor-api",
       "context_window": 1000000,
       "output_ceiling": 524288,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "minimax/minimax-m4",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.8,
+      "completion_per_1m": 3.1,
+      "cache_read_per_1m": 0.05,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 1000000,
+      "output_ceiling": 262144,
       "input_modalities": [
         "text",
         "image"
@@ -8352,7 +8440,7 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "recursive/flint-v1.0",
+      "model": "recursive/flint-v1.1",
       "pricing_style": "openai",
       "prompt_per_1m": 0.0,
       "completion_per_1m": 0.0,
@@ -9098,6 +9186,45 @@
         "high"
       ],
       "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "subquadratic/subq-savant-1.4",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.5,
+      "cache_read_per_1m": 0.01,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 4194304,
+      "output_ceiling": 4194304,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "subquadratic/subq-snap-1.2",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.04,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 393216,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "surface": "decision",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
