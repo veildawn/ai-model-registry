@@ -527,6 +527,30 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "alibaba/qwen4-35b-a3b",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.06,
+      "completion_per_1m": 0.36,
+      "cache_read_per_1m": 0.003,
+      "cache_write_per_1m": 0.075,
+      "source": "vendor-api",
+      "context_window": 1000000,
+      "output_ceiling": 262144,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "effort_levels": [
+        "none",
+        "low",
+        "high",
+        "xhigh"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "alibaba/qwen4-max",
       "pricing_style": "openai",
       "prompt_per_1m": 1.5,
@@ -541,6 +565,7 @@
         "image"
       ],
       "effort_levels": [
+        "none",
         "low",
         "high",
         "xhigh"
@@ -1847,6 +1872,21 @@
         "text"
       ],
       "surface": "video",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "bfl/flux-3.1-image",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "per_image": 0.015,
+      "source": "vendor-api",
+      "input_modalities": [
+        "text"
+      ],
+      "surface": "image",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {

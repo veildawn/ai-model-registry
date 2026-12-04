@@ -50,6 +50,22 @@
       "output_ceiling": 393216
     },
     {
+      "model": "ergo",
+      "source": "manual",
+      "context_window": 1048576,
+      "input_modalities": [
+        "text"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "output_ceiling": 131072
+    },
+    {
       "model": "gemma4:31b",
       "source": "manual",
       "context_window": 262144,
