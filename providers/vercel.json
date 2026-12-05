@@ -9159,6 +9159,28 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "stealth/tinsel-alpha",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "free": true,
+      "context_window": 1048576,
+      "output_ceiling": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "effort_levels": [
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "stepfun/step-3.7-flash",
       "pricing_style": "openai",
       "prompt_per_1m": 0.2,
@@ -10233,7 +10255,7 @@
       "pricing_style": "openai",
       "prompt_per_1m": 1.4,
       "completion_per_1m": 4.4,
-      "cache_read_per_1m": 0.14,
+      "cache_read_per_1m": 0.18,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1048576,
