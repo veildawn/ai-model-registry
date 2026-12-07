@@ -9253,11 +9253,12 @@
     {
       "model": "subquadratic/subq-savant-1.4",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.1,
-      "completion_per_1m": 0.5,
-      "cache_read_per_1m": 0.01,
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
+      "free": true,
       "context_window": 4194304,
       "output_ceiling": 4194304,
       "input_modalities": [
