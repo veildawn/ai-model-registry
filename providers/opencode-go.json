@@ -287,7 +287,15 @@
       "audio_out_per_1m": 0,
       "image_in_per_1m": 0,
       "source": "manual",
-      "surface": "chat"
+      "surface": "decision",
+      "context_window": 262144,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ]
     },
     {
       "model": "gemini-embedding-2",
