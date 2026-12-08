@@ -393,3 +393,54 @@ func TestClineDeepSeekAndPassModels(t *testing.T) {
 		t.Errorf("missing Cline model %q", model)
 	}
 }
+
+func TestGeminiDecision1OfficialPricingAndSurface(t *testing.T) {
+	for _, file := range []string{"providers/gemini.json", "providers/vertex.json"} {
+		body, err := registry.Files.ReadFile(file)
+		if err != nil {
+			t.Fatalf("%s: %v", file, err)
+		}
+		var provider struct {
+			Models []struct {
+				Model           string   `json:"model"`
+				PromptPer1M     float64  `json:"prompt_per_1m"`
+				CompletionPer1M float64  `json:"completion_per_1m"`
+				CacheReadPer1M  float64  `json:"cache_read_per_1m"`
+				CacheWritePer1M float64  `json:"cache_write_per_1m"`
+				Source          string   `json:"source"`
+				Surface         string   `json:"surface"`
+				ContextWindow   int      `json:"context_window"`
+				InputModalities []string `json:"input_modalities"`
+			} `json:"models"`
+		}
+		if err := json.Unmarshal(body, &provider); err != nil {
+			t.Fatalf("%s: %v", file, err)
+		}
+		found := false
+		for _, m := range provider.Models {
+			if m.Model != "gemini-decision-1" {
+				continue
+			}
+			found = true
+			if m.Source != "manual" {
+				t.Errorf("%s gemini-decision-1 source = %q, want manual", file, m.Source)
+			}
+			if m.Surface != "decision" {
+				t.Errorf("%s gemini-decision-1 surface = %q, want decision", file, m.Surface)
+			}
+			if m.PromptPer1M != 0.1 || m.CompletionPer1M != 0 || m.CacheReadPer1M != 0 || m.CacheWritePer1M != 0 {
+				t.Errorf("%s gemini-decision-1 rates = %v/%v/%v/%v, want 0.1/0/0/0",
+					file, m.PromptPer1M, m.CompletionPer1M, m.CacheReadPer1M, m.CacheWritePer1M)
+			}
+			if m.ContextWindow != 262144 {
+				t.Errorf("%s gemini-decision-1 context_window = %d, want 262144", file, m.ContextWindow)
+			}
+			if got := strings.Join(m.InputModalities, ","); got != "text,image,video,audio,pdf" {
+				t.Errorf("%s gemini-decision-1 input_modalities = %q, want text,image,video,audio,pdf", file, got)
+			}
+		}
+		if !found {
+			t.Errorf("%s missing gemini-decision-1", file)
+		}
+	}
+}

@@ -1181,6 +1181,25 @@
       "audio_out_per_1m": 9
     },
     {
+      "model": "gemini-decision-1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0,
+      "cache_read_per_1m": 0,
+      "cache_write_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "source": "manual",
+      "price_reviewed": "Google AI Studio / Vertex AI official GA rate ($0.10/1M input across text/image/video/audio/PDF, $0 output); aistudio.google.com/docs/models/gemini-decision-1",
+      "context_window": 262144,
+      "surface": "decision"
+    },
+    {
       "model": "gemini-omni-1.1-flash-preview",
       "pricing_style": "openai",
       "prompt_per_1m": 1.5,
