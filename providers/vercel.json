@@ -391,9 +391,9 @@
     {
       "model": "alibaba/qwen3.8-27b",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.06,
-      "completion_per_1m": 1.96,
-      "cache_read_per_1m": 0.059,
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 3.0,
+      "cache_read_per_1m": 0.1,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 262144,
