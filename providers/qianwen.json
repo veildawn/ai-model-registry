@@ -112,7 +112,7 @@
       "pricing_style": "openai",
       "prompt_per_1m": 1.6,
       "completion_per_1m": 6.4,
-      "cache_read_per_1m": 0,
+      "cache_read_per_1m": 0.32,
       "cache_write_per_1m": 0,
       "source": "litellm",
       "context_window": 30720,
@@ -130,8 +130,8 @@
       "cache_read_per_1m": 0,
       "cache_write_per_1m": 0,
       "source": "litellm",
-      "context_window": 129024,
-      "output_ceiling": 16384,
+      "context_window": 997952,
+      "output_ceiling": 32768,
       "surface": "chat",
       "input_modalities": [
         "text"
@@ -255,6 +255,34 @@
       "surface": "chat"
     },
     {
+      "model": "qwen3.5-flash",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.4,
+      "cache_read_per_1m": 0,
+      "cache_write_per_1m": 0.125,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 991808,
+      "output_ceiling": 65536,
+      "surface": "chat",
+      "effort_levels": [
+        "none",
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
       "model": "qwen3.6-flash",
       "pricing_style": "openai",
       "prompt_per_1m": 0.177334,
@@ -309,7 +337,7 @@
         "max"
       ],
       "surface": "chat",
-      "output_ceiling": 65536
+      "output_ceiling": 131072
     },
     {
       "model": "qwen3.8-flash",

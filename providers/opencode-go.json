@@ -1228,7 +1228,7 @@
         "text",
         "image"
       ],
-      "output_ceiling": 65536
+      "output_ceiling": 131072
     },
     {
       "model": "qwen3.8-max",

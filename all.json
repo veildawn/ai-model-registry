@@ -3938,7 +3938,7 @@
           "source": "manual",
           "price_reviewed": "Qwen official list rates for reference; Cline Pass settles in subscription credits.",
           "context_window": 991808,
-          "output_ceiling": 65536,
+          "output_ceiling": 131072,
           "input_modalities": [
             "text",
             "image"
@@ -6809,6 +6809,32 @@
           "effort_levels": [
             "minimal",
             "medium",
+            "high"
+          ]
+        },
+        {
+          "model": "gemini-nano-banana-3",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "source": "litellm",
+          "context_window": 131072,
+          "output_ceiling": 65536,
+          "surface": "image",
+          "effort_levels": [
+            "none",
+            "minimal",
             "high"
           ]
         },
@@ -10333,7 +10359,7 @@
             "text",
             "image"
           ],
-          "output_ceiling": 65536
+          "output_ceiling": 131072
         },
         {
           "model": "qwen3.8-max",
@@ -10873,7 +10899,7 @@
           "pricing_style": "openai",
           "prompt_per_1m": 1.6,
           "completion_per_1m": 6.4,
-          "cache_read_per_1m": 0,
+          "cache_read_per_1m": 0.32,
           "cache_write_per_1m": 0,
           "source": "litellm",
           "context_window": 30720,
@@ -10891,8 +10917,8 @@
           "cache_read_per_1m": 0,
           "cache_write_per_1m": 0,
           "source": "litellm",
-          "context_window": 129024,
-          "output_ceiling": 16384,
+          "context_window": 997952,
+          "output_ceiling": 32768,
           "surface": "chat",
           "input_modalities": [
             "text"
@@ -11016,6 +11042,34 @@
           "surface": "chat"
         },
         {
+          "model": "qwen3.5-flash",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.1,
+          "completion_per_1m": 0.4,
+          "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0.125,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "source": "litellm",
+          "context_window": 991808,
+          "output_ceiling": 65536,
+          "surface": "chat",
+          "effort_levels": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        {
           "model": "qwen3.6-flash",
           "pricing_style": "openai",
           "prompt_per_1m": 0.177334,
@@ -11070,7 +11124,7 @@
             "max"
           ],
           "surface": "chat",
-          "output_ceiling": 65536
+          "output_ceiling": 131072
         },
         {
           "model": "qwen3.8-flash",
@@ -11275,7 +11329,7 @@
           "effort_levels": [
             "max"
           ],
-          "output_ceiling": 65536
+          "output_ceiling": 131072
         },
         {
           "model": "qwen3.7-flash",
@@ -11609,7 +11663,7 @@
           "effort_levels": [
             "max"
           ],
-          "output_ceiling": 65536
+          "output_ceiling": 131072
         },
         {
           "model": "qwen3.7-flash",
@@ -16792,6 +16846,28 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "google/gemini-nano-banana-3",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.15,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 131072,
+          "output_ceiling": 65536,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "effort_levels": [
+            "minimal",
+            "medium",
+            "high"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "google/gemini-omni-1.2-flash",
           "pricing_style": "openai",
           "prompt_per_1m": 1.5,
@@ -17476,6 +17552,33 @@
           "cache_read_per_1m": 0.004,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "meta/muse-ember-1.1",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "free": true,
           "context_window": 1048576,
           "output_ceiling": 1048576,
           "input_modalities": [
@@ -22120,28 +22223,6 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
-          "model": "stealth/tinsel-alpha",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.0,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "free": true,
-          "context_window": 1048576,
-          "output_ceiling": 1048576,
-          "input_modalities": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "effort_levels": [
-            "max"
-          ],
-          "surface": "chat",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
           "model": "stepfun/step-3.7-flash",
           "pricing_style": "openai",
           "prompt_per_1m": 0.2,
@@ -24222,6 +24303,32 @@
           "effort_levels": [
             "minimal",
             "medium",
+            "high"
+          ]
+        },
+        {
+          "model": "gemini-nano-banana-3",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "source": "litellm",
+          "context_window": 131072,
+          "output_ceiling": 65536,
+          "surface": "image",
+          "effort_levels": [
+            "none",
+            "minimal",
             "high"
           ]
         },

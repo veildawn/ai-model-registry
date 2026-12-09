@@ -964,6 +964,32 @@
       ]
     },
     {
+      "model": "gemini-nano-banana-3",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0,
+      "cache_write_per_1m": 0,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "source": "litellm",
+      "context_window": 131072,
+      "output_ceiling": 65536,
+      "surface": "image",
+      "effort_levels": [
+        "none",
+        "minimal",
+        "high"
+      ]
+    },
+    {
       "model": "gemini-omni-1.1-flash",
       "pricing_style": "openai",
       "prompt_per_1m": 1.5,

@@ -3831,6 +3831,28 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "google/gemini-nano-banana-3",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.15,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 131072,
+      "output_ceiling": 65536,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "minimal",
+        "medium",
+        "high"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "google/gemini-omni-1.2-flash",
       "pricing_style": "openai",
       "prompt_per_1m": 1.5,
@@ -4515,6 +4537,33 @@
       "cache_read_per_1m": 0.004,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
+      "context_window": 1048576,
+      "output_ceiling": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "effort_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "meta/muse-ember-1.1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "free": true,
       "context_window": 1048576,
       "output_ceiling": 1048576,
       "input_modalities": [
@@ -9154,28 +9203,6 @@
         "medium",
         "high",
         "xhigh"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "stealth/tinsel-alpha",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.0,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": 0.0,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "free": true,
-      "context_window": 1048576,
-      "output_ceiling": 1048576,
-      "input_modalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "effort_levels": [
-        "max"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."

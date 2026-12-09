@@ -424,7 +424,7 @@
       "source": "manual",
       "price_reviewed": "Qwen official list rates for reference; Cline Pass settles in subscription credits.",
       "context_window": 991808,
-      "output_ceiling": 65536,
+      "output_ceiling": 131072,
       "input_modalities": [
         "text",
         "image"
