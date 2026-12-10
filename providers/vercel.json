@@ -3946,6 +3946,46 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "google/gemini-transcribe-1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.25,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "audio_in_per_1m": 1.25,
+      "source": "vendor-api",
+      "input_modalities": [
+        "audio"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "google/gemini-transcribe-live-1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0001,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "asr_per_second": 0.0001067,
+      "source": "vendor-api",
+      "input_modalities": [
+        "audio"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "google/gemma-4-26b-a4b-it",
       "pricing_style": "openai",
       "prompt_per_1m": 0.15,
