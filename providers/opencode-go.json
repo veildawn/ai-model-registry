@@ -223,31 +223,27 @@
         "max"
       ],
       "surface": "chat",
-      "output_ceiling": 393216
-    },
-    {
-      "model": "deepseek-v4.1-flash-fast",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.006,
-      "cache_write_per_1m": 0,
-      "audio_in_per_1m": 0,
-      "audio_out_per_1m": 0,
-      "image_in_per_1m": 0,
-      "source": "manual",
-      "context_window": 1000000,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "effort_levels": [
-        "low",
-        "high",
-        "max"
-      ],
-      "surface": "chat",
-      "output_ceiling": 393216
+      "output_ceiling": 393216,
+      "variants": {
+        "suffixes": [
+          "",
+          "-fast"
+        ],
+        "overrides": [
+          {
+            "suffixes": [
+              "-fast"
+            ],
+            "prompt_per_1m": 0.3,
+            "completion_per_1m": 1.2,
+            "cache_read_per_1m": 0.006,
+            "cache_write_per_1m": 0,
+            "audio_in_per_1m": 0,
+            "audio_out_per_1m": 0,
+            "image_in_per_1m": 0
+          }
+        ]
+      }
     },
     {
       "model": "gemini-4-argon",
