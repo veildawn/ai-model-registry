@@ -226,6 +226,30 @@
       "output_ceiling": 393216
     },
     {
+      "model": "deepseek-v4.1-flash-fast",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 1.2,
+      "cache_read_per_1m": 0.006,
+      "cache_write_per_1m": 0,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "source": "manual",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "output_ceiling": 393216
+    },
+    {
       "model": "gemini-4-argon",
       "pricing_style": "openai",
       "prompt_per_1m": 2,
@@ -432,8 +456,7 @@
       "context_window": 1000000,
       "input_modalities": [
         "text",
-        "image",
-        "pdf"
+        "image"
       ],
       "effort_levels": [
         "low",
@@ -441,7 +464,7 @@
         "max"
       ],
       "surface": "chat",
-      "output_ceiling": 131072
+      "output_ceiling": 128000
     },
     {
       "model": "gpt-5.6-luna",

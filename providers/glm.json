@@ -297,6 +297,30 @@
       "output_ceiling": 128000
     },
     {
+      "model": "glm-5.4",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "cache_read_per_1m": 0.26,
+      "cache_write_per_1m": 0,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
+    {
       "model": "glm-5v-turbo",
       "pricing_style": "openai",
       "prompt_per_1m": 1.2,

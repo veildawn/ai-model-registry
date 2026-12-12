@@ -141,7 +141,7 @@
     {
       "model": "glm-5.4",
       "source": "manual",
-      "context_window": 1048576,
+      "context_window": 1000000,
       "input_modalities": [
         "text",
         "image"
@@ -152,7 +152,7 @@
         "max"
       ],
       "surface": "chat",
-      "output_ceiling": 131072
+      "output_ceiling": 128000
     },
     {
       "model": "gpt-oss:120b",
