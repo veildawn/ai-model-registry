@@ -15820,6 +15820,42 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.15,
+          "completion_per_1m": 0.6,
+          "cache_read_per_1m": 0.003,
+          "cache_write_per_1m": 0.0,
+          "rate_variants": [
+            {
+              "name": "peak",
+              "utc_window_minutes": [
+                60,
+                240,
+                360,
+                600
+              ],
+              "weekdays_only": true,
+              "multiplier": 2.0
+            }
+          ],
+          "source": "vendor-api",
+          "context_window": 1000000,
+          "output_ceiling": 384000,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "effort_levels": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "elevenlabs/eleven-flash-v2",
           "pricing_style": "openai",
           "prompt_per_1m": 40.0,
@@ -22382,12 +22418,11 @@
         {
           "model": "subquadratic/subq-savant-1.4",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.0,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
+          "prompt_per_1m": 0.1,
+          "completion_per_1m": 0.5,
+          "cache_read_per_1m": 0.01,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
-          "free": true,
           "context_window": 4194304,
           "output_ceiling": 4194304,
           "input_modalities": [
