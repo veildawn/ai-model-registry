@@ -10290,7 +10290,8 @@
           "context_window": 1000000,
           "input_modalities": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "effort_levels": [
             "low",
