@@ -2716,7 +2716,8 @@
       "output_ceiling": 262144,
       "input_modalities": [
         "text",
-        "image"
+        "image",
+        "pdf"
       ],
       "effort_levels": [
         "none",
@@ -3872,6 +3873,28 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "google/gemini-decision-2",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 262144,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "decision",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "google/gemini-embedding-001",
       "pricing_style": "openai",
       "prompt_per_1m": 0.15,
@@ -4799,12 +4822,11 @@
     {
       "model": "meta/muse-ember-1.1",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.0,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": 0.0,
+      "prompt_per_1m": 0.07,
+      "completion_per_1m": 0.35,
+      "cache_read_per_1m": 0.002,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
-      "free": true,
       "context_window": 1048576,
       "output_ceiling": 1048576,
       "input_modalities": [
@@ -6326,11 +6348,11 @@
     {
       "model": "openai/gpt-4o-mini-transcribe",
       "pricing_style": "openai",
-      "prompt_per_1m": 1.25,
+      "prompt_per_1m": 3.0,
       "completion_per_1m": 5.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "audio_in_per_1m": 1.25,
+      "audio_in_per_1m": 3.0,
       "source": "vendor-api",
       "input_modalities": [
         "audio"
@@ -6341,11 +6363,11 @@
     {
       "model": "openai/gpt-4o-transcribe",
       "pricing_style": "openai",
-      "prompt_per_1m": 2.5,
+      "prompt_per_1m": 6.0,
       "completion_per_1m": 10.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "audio_in_per_1m": 2.5,
+      "audio_in_per_1m": 6.0,
       "source": "vendor-api",
       "input_modalities": [
         "audio"
@@ -7128,10 +7150,10 @@
     {
       "model": "openai/gpt-5.6-sol",
       "pricing_style": "openai",
-      "prompt_per_1m": 4.0,
-      "completion_per_1m": 20.0,
-      "cache_read_per_1m": 0.4,
-      "cache_write_per_1m": 5.0,
+      "prompt_per_1m": 5.0,
+      "completion_per_1m": 30.0,
+      "cache_read_per_1m": 0.5,
+      "cache_write_per_1m": 6.25,
       "source": "vendor-api",
       "context_window": 1050000,
       "output_ceiling": 128000,
@@ -7160,10 +7182,10 @@
             "suffixes": [
               "-fast"
             ],
-            "prompt_per_1m": 8.0,
-            "completion_per_1m": 40.0,
-            "cache_read_per_1m": 0.8,
-            "cache_write_per_1m": 10.0,
+            "prompt_per_1m": 10.0,
+            "completion_per_1m": 60.0,
+            "cache_read_per_1m": 1.0,
+            "cache_write_per_1m": 12.5,
             "audio_in_per_1m": 0,
             "audio_out_per_1m": 0,
             "image_in_per_1m": 0
@@ -7174,10 +7196,10 @@
     {
       "model": "openai/gpt-5.6-sol-batch",
       "pricing_style": "openai",
-      "prompt_per_1m": 2.0,
-      "completion_per_1m": 10.0,
-      "cache_read_per_1m": 0.2,
-      "cache_write_per_1m": 2.5,
+      "prompt_per_1m": 2.5,
+      "completion_per_1m": 15.0,
+      "cache_read_per_1m": 0.25,
+      "cache_write_per_1m": 3.125,
       "source": "vendor-api",
       "context_window": 1050000,
       "output_ceiling": 128000,
@@ -8437,6 +8459,53 @@
       "source": "vendor-api",
       "context_window": 131072,
       "output_ceiling": 131072,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "quiverai/arrow-2.5",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "free": true,
+      "context_window": 131072,
+      "output_ceiling": 65536,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "quiverai/arrow-2.5-telos",
+      "pricing_style": "openai",
+      "prompt_per_1m": 6.0,
+      "completion_per_1m": 30.0,
+      "cache_read_per_1m": 0.6,
+      "cache_write_per_1m": 7.5,
+      "source": "vendor-api",
+      "context_window": 131072,
+      "output_ceiling": 125000,
       "input_modalities": [
         "text",
         "image"
