@@ -379,6 +379,33 @@
       "output_ceiling": 128000
     },
     {
+      "model": "gpt-6-luna-healthcare",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.1,
+      "completion_per_1m": 0.5,
+      "cache_read_per_1m": 0.01,
+      "cache_write_per_1m": 0.125,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 922000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
       "model": "gpt-6-rosalind",
       "pricing_style": "openai",
       "prompt_per_1m": 10,
@@ -472,6 +499,33 @@
     },
     {
       "model": "gpt-6.1-terra",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1,
+      "completion_per_1m": 5,
+      "cache_read_per_1m": 0.05,
+      "cache_write_per_1m": 1.25,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 922000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "gpt-6.1-terra-healthcare",
       "pricing_style": "openai",
       "prompt_per_1m": 1,
       "completion_per_1m": 5,
@@ -622,6 +676,33 @@
     },
     {
       "model": "gpt-6.3-astra",
+      "pricing_style": "openai",
+      "prompt_per_1m": 8,
+      "completion_per_1m": 40,
+      "cache_read_per_1m": 0.4,
+      "cache_write_per_1m": 10,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "litellm",
+      "context_window": 922000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra-healthcare",
       "pricing_style": "openai",
       "prompt_per_1m": 8,
       "completion_per_1m": 40,
