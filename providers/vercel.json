@@ -3924,6 +3924,48 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "google/gemini-live-1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.75,
+      "completion_per_1m": 4.5,
+      "cache_read_per_1m": 0.0375,
+      "cache_write_per_1m": 0.0,
+      "audio_in_per_1m": 3.0,
+      "audio_out_per_1m": 12.0,
+      "source": "vendor-api",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "google/gemini-live-duplex-1",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.075,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "audio",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "google/gemini-nano-banana-2.1",
       "pricing_style": "openai",
       "prompt_per_1m": 1.5,
@@ -5030,6 +5072,30 @@
         "xhigh"
       ],
       "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "meta/muse-video-2.0",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "video_per_second": 0.08,
+      "source": "vendor-api",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "effort_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "surface": "video",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
