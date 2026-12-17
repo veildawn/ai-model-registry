@@ -17312,7 +17312,7 @@
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
-          "context_window": 262144,
+          "context_window": 256000,
           "output_ceiling": 131072,
           "input_modalities": [
             "text",
@@ -17685,6 +17685,23 @@
             "text"
           ],
           "surface": "audio",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "juice/juice-1",
+          "pricing_style": "openai",
+          "prompt_per_1m": 4.0,
+          "completion_per_1m": 22.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 32000,
+          "output_ceiling": 32000,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "surface": "chat",
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
@@ -18110,6 +18127,29 @@
         },
         {
           "model": "meta/muse-image-1.0",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "per_image": 0.01,
+          "source": "vendor-api",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "surface": "image",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "meta/muse-image-2.0",
           "pricing_style": "openai",
           "prompt_per_1m": 0.0,
           "completion_per_1m": 0.0,
@@ -22841,13 +22881,12 @@
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
           "context_window": 1048576,
-          "output_ceiling": 262144,
+          "output_ceiling": 131072,
           "input_modalities": [
             "text",
             "image"
           ],
           "effort_levels": [
-            "none",
             "minimal",
             "low",
             "medium",
@@ -22962,6 +23001,22 @@
           "model": "typesafe-ai/jev-1.14.0",
           "pricing_style": "openai",
           "prompt_per_1m": 0.042,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 32000,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "surface": "decision",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "typesafe-ai/jev-1.16.0",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.021,
           "completion_per_1m": 0.0,
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
