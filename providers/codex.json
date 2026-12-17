@@ -687,7 +687,8 @@
       "input_modalities": [
         "text",
         "image",
-        "audio"
+        "audio",
+        "video"
       ],
       "source": "litellm",
       "context_window": 922000,

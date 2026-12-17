@@ -5271,7 +5271,8 @@
           "input_modalities": [
             "text",
             "image",
-            "audio"
+            "audio",
+            "video"
           ],
           "source": "litellm",
           "context_window": 922000,
@@ -18805,6 +18806,54 @@
           "input_modalities": [
             "text",
             "image"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "mistral/mistral-5-flash",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.21,
+          "completion_per_1m": 0.6,
+          "cache_read_per_1m": 0.025,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 262144,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "effort_levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "mistral/mistral-5-nano",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.105,
+          "completion_per_1m": 0.3,
+          "cache_read_per_1m": 0.0125,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 262144,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "effort_levels": [
+            "none",
+            "low",
+            "medium",
+            "high"
           ],
           "surface": "chat",
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
