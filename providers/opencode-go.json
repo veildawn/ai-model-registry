@@ -718,7 +718,7 @@
       "audio_out_per_1m": 0,
       "image_in_per_1m": 0,
       "source": "manual",
-      "context_window": 262144,
+      "context_window": 1048576,
       "input_modalities": [
         "text"
       ],

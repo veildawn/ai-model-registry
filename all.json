@@ -9982,7 +9982,7 @@
           "audio_out_per_1m": 0,
           "image_in_per_1m": 0,
           "source": "manual",
-          "context_window": 262144,
+          "context_window": 1048576,
           "input_modalities": [
             "text"
           ],
@@ -19273,22 +19273,6 @@
             "text"
           ],
           "surface": "chat",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
-          "model": "nace-ai/drex-max-v1.2",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.04,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 262144,
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "surface": "decision",
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
