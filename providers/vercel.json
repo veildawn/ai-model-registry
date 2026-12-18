@@ -2707,9 +2707,9 @@
     {
       "model": "deepseek/deepseek-v4.1-flash-1214",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.007,
+      "prompt_per_1m": 0.25,
+      "completion_per_1m": 1.0,
+      "cache_read_per_1m": 0.005,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1048576,
@@ -2718,6 +2718,29 @@
         "text",
         "image",
         "pdf"
+      ],
+      "effort_levels": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.5,
+      "completion_per_1m": 2.0,
+      "cache_read_per_1m": 0.01,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 1048576,
+      "output_ceiling": 262144,
+      "input_modalities": [
+        "text",
+        "image"
       ],
       "effort_levels": [
         "none",
@@ -4971,6 +4994,28 @@
         "xhigh"
       ],
       "surface": "image",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
+      "model": "meta/muse-realtime-voice-1.0",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.0,
+      "completion_per_1m": 0.0,
+      "cache_read_per_1m": 0.0,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "effort_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "surface": "audio",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
