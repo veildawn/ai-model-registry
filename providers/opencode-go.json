@@ -739,6 +739,19 @@
       "surface": "chat"
     },
     {
+      "model": "jev-1.16",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0,
+      "completion_per_1m": 0,
+      "cache_read_per_1m": 0,
+      "cache_write_per_1m": 0,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "source": "manual",
+      "surface": "chat"
+    },
+    {
       "model": "kimi-k2.5",
       "pricing_style": "openai",
       "prompt_per_1m": 0.6,

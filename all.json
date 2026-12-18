@@ -957,6 +957,28 @@
           ]
         },
         {
+          "model": "gemini-4-helium-eap",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.075,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
+          "surface": "chat"
+        },
+        {
           "model": "gemini-4-hydrogen",
           "pricing_style": "openai",
           "prompt_per_1m": 1.5,
@@ -6768,6 +6790,28 @@
           ]
         },
         {
+          "model": "gemini-4-helium-eap",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.075,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "source": "litellm",
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
+          "surface": "chat"
+        },
+        {
           "model": "gemini-4-hydrogen",
           "pricing_style": "openai",
           "prompt_per_1m": 1.5,
@@ -9991,6 +10035,19 @@
         },
         {
           "model": "jev-1.14",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0,
+          "completion_per_1m": 0,
+          "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "source": "manual",
+          "surface": "chat"
+        },
+        {
+          "model": "jev-1.16",
           "pricing_style": "openai",
           "prompt_per_1m": 0,
           "completion_per_1m": 0,
@@ -15367,6 +15424,21 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "bytedance/seedance-2.6",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "surface": "video",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "bytedance/seedance-v1.0-pro",
           "pricing_style": "openai",
           "prompt_per_1m": 0.0,
@@ -17188,6 +17260,32 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "google/gemini-helium",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.075,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf",
+            "video"
+          ],
+          "effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "google/gemini-live-1",
           "pricing_style": "openai",
           "prompt_per_1m": 0.75,
@@ -17926,6 +18024,22 @@
             "text"
           ],
           "surface": "video",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "langchain/raven-1",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "free": true,
+          "context_window": 5000000,
+          "input_modalities": [
+            "text"
+          ],
+          "surface": "decision",
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
@@ -24699,6 +24813,28 @@
             "medium",
             "high"
           ]
+        },
+        {
+          "model": "gemini-4-helium-eap",
+          "pricing_style": "openai",
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.075,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "input_modalities": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "source": "litellm",
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
+          "surface": "chat"
         },
         {
           "model": "gemini-4-hydrogen",
