@@ -21848,12 +21848,11 @@
         {
           "model": "quiverai/arrow-2.5",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.0,
-          "completion_per_1m": 0.0,
-          "cache_read_per_1m": 0.0,
-          "cache_write_per_1m": 0.0,
+          "prompt_per_1m": 4.0,
+          "completion_per_1m": 20.0,
+          "cache_read_per_1m": 0.4,
+          "cache_write_per_1m": 5.0,
           "source": "vendor-api",
-          "free": true,
           "context_window": 131072,
           "output_ceiling": 65536,
           "input_modalities": [
