@@ -5017,10 +5017,10 @@
         "video"
       ],
       "effort_levels": [
-        "none",
         "low",
         "medium",
-        "high"
+        "high",
+        "xhigh"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
