@@ -5001,6 +5001,31 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "meta/muse-glimmer-1.5",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.3,
+      "completion_per_1m": 1.2,
+      "cache_read_per_1m": 0.04,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 1048576,
+      "output_ceiling": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf",
+        "video"
+      ],
+      "effort_levels": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "meta/muse-glimmer-30b",
       "pricing_style": "openai",
       "prompt_per_1m": 0.35,
@@ -5519,27 +5544,6 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "minimax/minimax-m2.7",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 1.2,
-      "cache_read_per_1m": 0.06,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 204800,
-      "output_ceiling": 131072,
-      "input_modalities": [
-        "text"
-      ],
-      "effort_levels": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
       "model": "minimax/minimax-m3",
       "pricing_style": "openai",
       "prompt_per_1m": 0.3,
@@ -5922,22 +5926,6 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "moonshotai/kimi-k2",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.57,
-      "completion_per_1m": 2.3,
-      "cache_read_per_1m": 0.0,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 131072,
-      "output_ceiling": 131072,
-      "input_modalities": [
-        "text"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
       "model": "moonshotai/kimi-k2.5",
       "pricing_style": "openai",
       "prompt_per_1m": 0.6,
@@ -5950,12 +5938,6 @@
       "input_modalities": [
         "text",
         "image"
-      ],
-      "effort_levels": [
-        "none",
-        "low",
-        "medium",
-        "high"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
@@ -8300,29 +8282,6 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "openai/o1",
-      "pricing_style": "openai",
-      "prompt_per_1m": 15.0,
-      "completion_per_1m": 60.0,
-      "cache_read_per_1m": 7.5,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 200000,
-      "output_ceiling": 100000,
-      "input_modalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "effort_levels": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
       "model": "openai/o3-mini",
       "pricing_style": "openai",
       "prompt_per_1m": 1.1,
@@ -8334,29 +8293,6 @@
       "output_ceiling": 100000,
       "input_modalities": [
         "text"
-      ],
-      "effort_levels": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "openai/o4-mini",
-      "pricing_style": "openai",
-      "prompt_per_1m": 1.1,
-      "completion_per_1m": 4.4,
-      "cache_read_per_1m": 0.275,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 200000,
-      "output_ceiling": 100000,
-      "input_modalities": [
-        "text",
-        "image",
-        "pdf"
       ],
       "effort_levels": [
         "low",
@@ -9791,33 +9727,6 @@
       "effort_levels": [
         "none",
         "high"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "thinkingmachines/inkling",
-      "pricing_style": "openai",
-      "prompt_per_1m": 1.0,
-      "completion_per_1m": 4.05,
-      "cache_read_per_1m": 0.17,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 256000,
-      "output_ceiling": 256000,
-      "input_modalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "effort_levels": [
-        "none",
-        "minimal",
-        "low",
-        "medium",
-        "high",
-        "xhigh",
-        "max"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."

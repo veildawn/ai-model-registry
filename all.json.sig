@@ -1,7 +1,7 @@
 {
   "algorithm": "ed25519",
   "artifact": "all.json",
-  "sha256": "21d67da23ece7e4bc6e87a84e131d0255f5a02bf528dd55e3a8e2b849d77de91",
+  "sha256": "d4efa8ffb09e836eac481160dd1c22d2ce23c8b731a611a8783d7f0f63fcde38",
   "key_id": "ed25519:7454620c5dac2bc6",
-  "sig": "f77bbdab8d8ca424ade7e2fc2d00b8e7dee034f8ece3cf7de41d607d0f6ca5ff7a41fe746ef7d451ccd15bd48305151918fdc9a024cdaf99668b97e45e9a8e0e"
+  "sig": "85793b6cbf344d9efc5f11f7c01e29c7231d68367afc05ae819fae65328754ab50d34eb7c3026cf43b14c28cc399495bce4cdb9f98354ea61f364628f44ee503"
 }
