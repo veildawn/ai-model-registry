@@ -431,6 +431,29 @@
       "output_ceiling": 128000
     },
     {
+      "model": "glm-5.3-fast",
+      "pricing_style": "openai",
+      "prompt_per_1m": 1.4,
+      "completion_per_1m": 4.4,
+      "cache_read_per_1m": 0.26,
+      "cache_write_per_1m": 0,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "source": "manual",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "output_ceiling": 128000
+    },
+    {
       "model": "glm-5.3-flash",
       "pricing_style": "openai",
       "prompt_per_1m": 0.075,
@@ -831,6 +854,30 @@
     },
     {
       "model": "kimi-k3.1-pro",
+      "pricing_style": "openai",
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
+      "cache_read_per_1m": 0.2,
+      "cache_write_per_1m": 2,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "source": "manual",
+      "context_window": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "output_ceiling": 1048576
+    },
+    {
+      "model": "kimi-k3.1-pro-fast",
       "pricing_style": "openai",
       "prompt_per_1m": 2,
       "completion_per_1m": 10,
