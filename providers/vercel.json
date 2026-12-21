@@ -3879,9 +3879,9 @@
             "suffixes": [
               "-fast"
             ],
-            "prompt_per_1m": 5.4,
-            "completion_per_1m": 27.0,
-            "cache_read_per_1m": 0.27,
+            "prompt_per_1m": 6.0,
+            "completion_per_1m": 30.0,
+            "cache_read_per_1m": 0.3,
             "cache_write_per_1m": 0.0,
             "audio_in_per_1m": 0,
             "audio_out_per_1m": 0,
