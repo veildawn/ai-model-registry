@@ -9581,6 +9581,28 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
+      "model": "subquadratic/subq-savant-1.5",
+      "pricing_style": "openai",
+      "prompt_per_1m": 0.05,
+      "completion_per_1m": 0.25,
+      "cache_read_per_1m": 0.005,
+      "cache_write_per_1m": 0.0,
+      "source": "vendor-api",
+      "context_window": 4194304,
+      "output_ceiling": 4194304,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+    },
+    {
       "model": "subquadratic/subq-snap-1.3",
       "pricing_style": "openai",
       "prompt_per_1m": 0.02,
