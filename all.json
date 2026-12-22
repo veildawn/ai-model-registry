@@ -9262,7 +9262,8 @@
           "context_window": 1048576,
           "input_modalities": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "effort_levels": [
             "none",
@@ -10236,7 +10237,8 @@
           "context_window": 1048576,
           "input_modalities": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "effort_levels": [
             "none",
@@ -10259,7 +10261,8 @@
           "context_window": 1048576,
           "input_modalities": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "effort_levels": [
             "none",
@@ -23615,13 +23618,13 @@
         {
           "model": "tencent/hy4",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.417,
-          "completion_per_1m": 1.2505,
-          "cache_read_per_1m": 0.021,
+          "prompt_per_1m": 0.834,
+          "completion_per_1m": 2.501,
+          "cache_read_per_1m": 0.042,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
-          "context_window": 1024000,
-          "output_ceiling": 64000,
+          "context_window": 1048576,
+          "output_ceiling": 131072,
           "input_modalities": [
             "text",
             "image"
@@ -23855,6 +23858,56 @@
             "image"
           ],
           "surface": "decision",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "upstage/solar-mini-4.5",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.03,
+          "completion_per_1m": 0.12,
+          "cache_read_per_1m": 0.003,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 524288,
+          "output_ceiling": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "effort_levels": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "upstage/solar-pro-4",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.15,
+          "completion_per_1m": 0.6,
+          "cache_read_per_1m": 0.03,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 524288,
+          "output_ceiling": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "effort_levels": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "surface": "chat",
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
