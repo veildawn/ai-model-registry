@@ -623,6 +623,24 @@
       "surface": "chat"
     },
     {
+      "model": "gpt-6.2-cyber",
+      "pricing_style": "openai",
+      "prompt_per_1m": 40,
+      "completion_per_1m": 200,
+      "cache_read_per_1m": 2,
+      "cache_write_per_1m": 50,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text"
+      ],
+      "source": "litellm",
+      "context_window": 922000,
+      "output_ceiling": 128000,
+      "surface": "chat"
+    },
+    {
       "model": "gpt-6.2-sol",
       "pricing_style": "openai",
       "prompt_per_1m": 2,
@@ -728,6 +746,27 @@
         "xhigh",
         "max"
       ]
+    },
+    {
+      "model": "gpt-6.3-astra-law",
+      "pricing_style": "openai",
+      "prompt_per_1m": 8,
+      "completion_per_1m": 40,
+      "cache_read_per_1m": 0.4,
+      "cache_write_per_1m": 10,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "source": "litellm",
+      "context_window": 922000,
+      "output_ceiling": 128000,
+      "surface": "chat"
     },
     {
       "model": "gpt-image-1",

@@ -319,6 +319,32 @@
       ]
     },
     {
+      "model": "anthropic.claude-opus-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 4.4,
+      "completion_per_1m": 22,
+      "cache_read_per_1m": 0.22,
+      "cache_write_per_1m": 5.5,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
       "model": "anthropic.claude-sonnet-4-5-20250929-v1:0",
       "pricing_style": "anthropic",
       "prompt_per_1m": 3.3,
@@ -394,6 +420,32 @@
       "completion_per_1m": 11,
       "cache_read_per_1m": 0.11,
       "cache_write_per_1m": 2.75,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "anthropic.claude-sonnet-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 2.2,
+      "completion_per_1m": 11,
+      "cache_read_per_1m": 0.11,
+      "cache_write_per_1m": 2.75,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
       "input_modalities": [
         "text",
         "image"
@@ -1571,6 +1623,32 @@
       ]
     },
     {
+      "model": "global.anthropic.claude-opus-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 4,
+      "completion_per_1m": 20,
+      "cache_read_per_1m": 0.2,
+      "cache_write_per_1m": 5,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
       "model": "global.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "pricing_style": "anthropic",
       "prompt_per_1m": 3,
@@ -1646,6 +1724,32 @@
       "completion_per_1m": 10,
       "cache_read_per_1m": 0.1,
       "cache_write_per_1m": 2.5,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "global.anthropic.claude-sonnet-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 2,
+      "completion_per_1m": 10,
+      "cache_read_per_1m": 0.1,
+      "cache_write_per_1m": 2.5,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
       "input_modalities": [
         "text",
         "image"
@@ -2205,6 +2309,32 @@
       ]
     },
     {
+      "model": "us.anthropic.claude-opus-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 4.4,
+      "completion_per_1m": 22,
+      "cache_read_per_1m": 0.22,
+      "cache_write_per_1m": 5.5,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "pricing_style": "anthropic",
       "prompt_per_1m": 3.3,
@@ -2280,6 +2410,32 @@
       "completion_per_1m": 11,
       "cache_read_per_1m": 0.11,
       "cache_write_per_1m": 2.75,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source": "litellm",
+      "context_window": 1000000,
+      "output_ceiling": 128000,
+      "surface": "chat",
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "us.anthropic.claude-sonnet-5-6",
+      "pricing_style": "anthropic",
+      "prompt_per_1m": 2.2,
+      "completion_per_1m": 11,
+      "cache_read_per_1m": 0.11,
+      "cache_write_per_1m": 2.75,
+      "audio_in_per_1m": 0,
+      "audio_out_per_1m": 0,
+      "image_in_per_1m": 0,
       "input_modalities": [
         "text",
         "image"
