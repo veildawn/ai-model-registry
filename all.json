@@ -10421,6 +10421,31 @@
           }
         },
         {
+          "model": "kimi-k3.2-flash",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.3,
+          "completion_per_1m": 1.2,
+          "cache_read_per_1m": 0.006,
+          "cache_write_per_1m": 0.3,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "source": "manual",
+          "context_window": 1048576,
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "effort_levels": [
+            "low",
+            "high",
+            "max"
+          ],
+          "surface": "chat",
+          "output_ceiling": 1048576
+        },
+        {
           "model": "longcat-2.5",
           "pricing_style": "openai",
           "prompt_per_1m": 0.3,
@@ -15822,6 +15847,21 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "bytedance/seedance-2.6-flash",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "surface": "video",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "bytedance/seedance-v1.0-pro",
           "pricing_style": "openai",
           "prompt_per_1m": 0.0,
@@ -18309,7 +18349,23 @@
           "completion_per_1m": 0.0,
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
-          "asr_per_second": 4.167e-05,
+          "asr_per_second": 2.778e-05,
+          "source": "vendor-api",
+          "free": true,
+          "input_modalities": [
+            "audio"
+          ],
+          "surface": "audio",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "inworld/inworld-stt-1.5",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "asr_per_second": 2.778e-05,
           "source": "vendor-api",
           "free": true,
           "input_modalities": [
