@@ -11157,11 +11157,61 @@
           "surface": "chat"
         },
         {
+          "model": "subq-savant-1.4",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.1,
+          "completion_per_1m": 0.5,
+          "cache_read_per_1m": 0.01,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "source": "manual",
+          "context_window": 4194304,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "effort_levels": [
+            "low",
+            "high",
+            "max"
+          ],
+          "surface": "chat",
+          "output_ceiling": 4194304
+        },
+        {
           "model": "subq-savant-1.4-free",
           "pricing_style": "openai",
           "prompt_per_1m": 0,
           "completion_per_1m": 0,
           "cache_read_per_1m": 0,
+          "cache_write_per_1m": 0,
+          "audio_in_per_1m": 0,
+          "audio_out_per_1m": 0,
+          "image_in_per_1m": 0,
+          "source": "manual",
+          "context_window": 4194304,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "effort_levels": [
+            "low",
+            "high",
+            "max"
+          ],
+          "surface": "chat",
+          "output_ceiling": 4194304
+        },
+        {
+          "model": "subq-savant-1.5",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.1,
+          "completion_per_1m": 0.5,
+          "cache_read_per_1m": 0.01,
           "cache_write_per_1m": 0,
           "audio_in_per_1m": 0,
           "audio_out_per_1m": 0,
@@ -15394,6 +15444,26 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "assemblyai/stt-3.7-realtime",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "input_modalities": [
+            "audio"
+          ],
+          "surface": "audio",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models.",
+          "variants": {
+            "suffixes": [
+              "",
+              "-agent"
+            ]
+          }
+        },
+        {
           "model": "assemblyai/tts-1",
           "pricing_style": "openai",
           "prompt_per_1m": 15.0,
@@ -15433,6 +15503,20 @@
           "asr_per_second": 4.167e-05,
           "source": "vendor-api",
           "free": true,
+          "input_modalities": [
+            "audio"
+          ],
+          "surface": "audio",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
+          "model": "assemblyai/universal-3.6-pro-realtime",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
           "input_modalities": [
             "audio"
           ],
@@ -18380,11 +18464,11 @@
         {
           "model": "inworld/inworld-tts-2",
           "pricing_style": "openai",
-          "prompt_per_1m": 25.0,
+          "prompt_per_1m": 20.0,
           "completion_per_1m": 0.0,
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
-          "tts_per_1m_chars": 25.0,
+          "tts_per_1m_chars": 20.0,
           "source": "vendor-api",
           "input_modalities": [
             "text"
@@ -20049,7 +20133,7 @@
         {
           "model": "nace-ai/drex-max-v2",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.04,
+          "prompt_per_1m": 0.035,
           "completion_per_1m": 0.0,
           "cache_read_per_1m": 0.0,
           "cache_write_per_1m": 0.0,
