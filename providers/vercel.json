@@ -3167,7 +3167,7 @@
       "completion_per_1m": 0.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "asr_per_second": 6.111e-05,
+      "asr_per_second": 5.556e-05,
       "source": "vendor-api",
       "free": true,
       "input_modalities": [
