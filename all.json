@@ -23911,6 +23911,24 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "vercel/auto",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.0,
+          "completion_per_1m": 0.0,
+          "cache_read_per_1m": 0.0,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 872000,
+          "output_ceiling": 128000,
+          "input_modalities": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "voyage/rerank-2.5",
           "pricing_style": "openai",
           "prompt_per_1m": 0.05,
