@@ -471,6 +471,20 @@
       "output_ceiling": 128000
     },
     {
+      "model": "nemotron-3.5-super",
+      "source": "manual",
+      "context_window": 262144,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "effort_levels": [
+        "medium"
+      ],
+      "surface": "chat",
+      "output_ceiling": 8192
+    },
+    {
       "model": "qwen3.5:397b",
       "source": "manual",
       "context_window": 262144,
