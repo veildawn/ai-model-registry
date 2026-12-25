@@ -6285,59 +6285,14 @@
       "pricing_style": "openai",
       "prompt_per_1m": 0.95,
       "completion_per_1m": 4.0,
-      "cache_read_per_1m": 0.16,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 262000,
-      "output_ceiling": 262000,
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "moonshotai/kimi-k2.7-code",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.95,
-      "completion_per_1m": 4.0,
       "cache_read_per_1m": 0.19,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
-      "context_window": 256000,
-      "output_ceiling": 32768,
-      "input_modalities": [
-        "text",
-        "image",
-        "pdf",
-        "video"
-      ],
-      "effort_levels": [
-        "none",
-        "low",
-        "medium",
-        "high"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "moonshotai/kimi-k2.7-code-highspeed",
-      "pricing_style": "openai",
-      "prompt_per_1m": 1.9,
-      "completion_per_1m": 8.0,
-      "cache_read_per_1m": 0.38,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
       "context_window": 262144,
-      "output_ceiling": 32768,
+      "output_ceiling": 262144,
       "input_modalities": [
         "text",
-        "image",
-        "pdf",
-        "video"
+        "image"
       ],
       "effort_levels": [
         "none",
