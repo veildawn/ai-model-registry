@@ -17767,8 +17767,8 @@
           "cache_read_per_1m": 0.15,
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
-          "context_window": 1000000,
-          "output_ceiling": 1000000,
+          "context_window": 1048576,
+          "output_ceiling": 1048576,
           "input_modalities": [
             "text",
             "image",
@@ -24559,7 +24559,7 @@
           "cache_write_per_1m": 0.0,
           "source": "vendor-api",
           "context_window": 1000000,
-          "output_ceiling": 1000000,
+          "output_ceiling": 131072,
           "input_modalities": [
             "text"
           ],
