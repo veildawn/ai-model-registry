@@ -886,7 +886,9 @@
       ],
       "effort_levels": [
         "low",
+        "medium",
         "high",
+        "xhigh",
         "max"
       ],
       "surface": "chat",
