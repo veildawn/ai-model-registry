@@ -18249,28 +18249,6 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
-          "model": "inception/mercury-3",
-          "pricing_style": "openai",
-          "prompt_per_1m": 0.1,
-          "completion_per_1m": 0.35,
-          "cache_read_per_1m": 0.01,
-          "cache_write_per_1m": 0.0,
-          "source": "vendor-api",
-          "context_window": 1000000,
-          "output_ceiling": 131072,
-          "input_modalities": [
-            "text"
-          ],
-          "effort_levels": [
-            "instant",
-            "low",
-            "medium",
-            "high"
-          ],
-          "surface": "chat",
-          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-        },
-        {
           "model": "inclusionai/ling-3.0-flash",
           "pricing_style": "openai",
           "prompt_per_1m": 0.021,
