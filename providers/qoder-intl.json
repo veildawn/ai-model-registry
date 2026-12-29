@@ -290,7 +290,6 @@
       "source": "manual",
       "context_window": 1048576,
       "effort_levels": [
-        "none",
         "low",
         "high",
         "max"
