@@ -105,6 +105,56 @@
       "output_ceiling": 128000
     },
     {
+      "model": "glm-5.3",
+      "source": "manual",
+      "price_reviewed": "Unpriced: WorkBuddy settles in subscription credits and publishes no per-model USD-per-token list price for this model.",
+      "context_window": 1000000,
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "input_modalities": [
+        "text"
+      ],
+      "output_ceiling": 128000
+    },
+    {
+      "model": "glm-5.3-flash",
+      "source": "manual",
+      "price_reviewed": "Unpriced: WorkBuddy settles in subscription credits and publishes no per-model USD-per-token list price for this model.",
+      "context_window": 1048576,
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_ceiling": 128000
+    },
+    {
+      "model": "glm-5.4",
+      "source": "manual",
+      "price_reviewed": "Unpriced: WorkBuddy settles in subscription credits and publishes no per-model USD-per-token list price for this model.",
+      "context_window": 1000000,
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_ceiling": 128000
+    },
+    {
       "model": "hy3",
       "pricing_style": "openai",
       "prompt_per_1m": 0.147778,
@@ -183,6 +233,24 @@
       "output_ceiling": 1048576
     },
     {
+      "model": "kimi-k3.2-flash",
+      "source": "manual",
+      "price_reviewed": "Unpriced: WorkBuddy settles in subscription credits and publishes no per-model USD-per-token list price for this model.",
+      "context_window": 1048576,
+      "effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "surface": "chat",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_ceiling": 1048576
+    },
+    {
       "model": "minimax-m3",
       "pricing_style": "openai",
       "prompt_per_1m": 0.3,
@@ -204,6 +272,24 @@
         "high"
       ],
       "output_ceiling": 128000
+    },
+    {
+      "model": "qwen4-max",
+      "source": "manual",
+      "price_reviewed": "Unpriced: WorkBuddy settles in subscription credits and publishes no per-model USD-per-token list price for this model.",
+      "context_window": 991808,
+      "effort_levels": [
+        "none",
+        "low",
+        "high",
+        "xhigh"
+      ],
+      "surface": "chat",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_ceiling": 131072
     }
   ],
   "hidden_models": [
