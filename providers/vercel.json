@@ -6390,10 +6390,10 @@
       "prompt_per_1m": 0.3,
       "completion_per_1m": 1.2,
       "cache_read_per_1m": 0.006,
-      "cache_write_per_1m": 0.3,
+      "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1048576,
-      "output_ceiling": 1048576,
+      "output_ceiling": 943718,
       "input_modalities": [
         "text",
         "image"
