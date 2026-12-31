@@ -3309,21 +3309,6 @@
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
     },
     {
-      "model": "fish-audio/s1",
-      "pricing_style": "openai",
-      "prompt_per_1m": 15.0,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": 0.0,
-      "cache_write_per_1m": 0.0,
-      "tts_per_1m_chars": 15.0,
-      "source": "vendor-api",
-      "input_modalities": [
-        "text"
-      ],
-      "surface": "audio",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
       "model": "fish-audio/s2-pro",
       "pricing_style": "openai",
       "prompt_per_1m": 15.0,
@@ -3381,21 +3366,6 @@
       "free": true,
       "input_modalities": [
         "text"
-      ],
-      "surface": "audio",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "fish-audio/transcribe-1",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.0001,
-      "completion_per_1m": 0.0,
-      "cache_read_per_1m": 0.0,
-      "cache_write_per_1m": 0.0,
-      "asr_per_second": 0.0001,
-      "source": "vendor-api",
-      "input_modalities": [
-        "audio"
       ],
       "surface": "audio",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
