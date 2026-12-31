@@ -292,6 +292,25 @@
       "output_ceiling": 1048576
     },
     {
+      "model": "kimi-k3.2-flash",
+      "source": "manual",
+      "context_window": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "effort_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "surface": "chat",
+      "output_ceiling": 1048576
+    },
+    {
       "model": "mimo-v2.6-flash",
       "source": "manual",
       "context_window": 1048576,
