@@ -3341,13 +3341,12 @@
     {
       "model": "fish-audio/s3-pro",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.0,
+      "prompt_per_1m": 15.0,
       "completion_per_1m": 0.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "tts_per_1m_chars": 0.0,
+      "tts_per_1m_chars": 15.0,
       "source": "vendor-api",
-      "free": true,
       "input_modalities": [
         "text"
       ],
@@ -3377,7 +3376,7 @@
       "completion_per_1m": 0.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "asr_per_second": 0.0,
+      "asr_per_second": 4.444e-05,
       "source": "vendor-api",
       "free": true,
       "input_modalities": [
@@ -3836,9 +3835,9 @@
     {
       "model": "google/gemini-3.6-flash",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.75,
-      "completion_per_1m": 3.75,
-      "cache_read_per_1m": 0.075,
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.15,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1000000,
@@ -3861,9 +3860,9 @@
     {
       "model": "google/gemini-3.6-flash-batch",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.375,
-      "completion_per_1m": 1.875,
-      "cache_read_per_1m": 0.0375,
+      "prompt_per_1m": 0.75,
+      "completion_per_1m": 3.75,
+      "cache_read_per_1m": 0.075,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1000000,
@@ -3886,9 +3885,9 @@
     {
       "model": "google/gemini-3.7-flash",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.75,
-      "completion_per_1m": 3.75,
-      "cache_read_per_1m": 0.075,
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.15,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1000000,
@@ -3910,9 +3909,9 @@
     {
       "model": "google/gemini-3.8-flash",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.75,
-      "completion_per_1m": 3.75,
-      "cache_read_per_1m": 0.075,
+      "prompt_per_1m": 1.5,
+      "completion_per_1m": 7.5,
+      "cache_read_per_1m": 0.15,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
       "context_window": 1000000,
@@ -3934,11 +3933,11 @@
     {
       "model": "google/gemini-3.8-flash-lite-tts",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 6.0,
+      "prompt_per_1m": 1.0,
+      "completion_per_1m": 12.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "audio_out_per_1m": 6.0,
+      "audio_out_per_1m": 12.0,
       "source": "vendor-api",
       "input_modalities": [
         "text"
@@ -3954,11 +3953,11 @@
     {
       "model": "google/gemini-3.8-flash-tts",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.5,
-      "completion_per_1m": 9.0,
+      "prompt_per_1m": 1.0,
+      "completion_per_1m": 18.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
-      "audio_out_per_1m": 9.0,
+      "audio_out_per_1m": 18.0,
       "source": "vendor-api",
       "input_modalities": [
         "text"
@@ -4984,12 +4983,11 @@
     {
       "model": "langchain/raven-1",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.0,
+      "prompt_per_1m": 0.0018,
       "completion_per_1m": 0.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
       "source": "vendor-api",
-      "free": true,
       "context_window": 5000000,
       "input_modalities": [
         "text"
@@ -5843,22 +5841,6 @@
         "high",
         "xhigh",
         "max"
-      ],
-      "surface": "chat",
-      "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
-    },
-    {
-      "model": "mistral/codestral",
-      "pricing_style": "openai",
-      "prompt_per_1m": 0.3,
-      "completion_per_1m": 0.9,
-      "cache_read_per_1m": 0.03,
-      "cache_write_per_1m": 0.0,
-      "source": "vendor-api",
-      "context_window": 128000,
-      "output_ceiling": 4000,
-      "input_modalities": [
-        "text"
       ],
       "surface": "chat",
       "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
@@ -10234,7 +10216,7 @@
     {
       "model": "typesafe-ai/jev-1.16.0",
       "pricing_style": "openai",
-      "prompt_per_1m": 0.021,
+      "prompt_per_1m": 0.042,
       "completion_per_1m": 0.0,
       "cache_read_per_1m": 0.0,
       "cache_write_per_1m": 0.0,
