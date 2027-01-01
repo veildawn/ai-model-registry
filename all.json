@@ -22842,6 +22842,22 @@
           "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
         },
         {
+          "model": "river/river-1-base",
+          "pricing_style": "openai",
+          "prompt_per_1m": 0.5,
+          "completion_per_1m": 2.5,
+          "cache_read_per_1m": 0.05,
+          "cache_write_per_1m": 0.0,
+          "source": "vendor-api",
+          "context_window": 1048576,
+          "output_ceiling": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "surface": "chat",
+          "price_reviewed": "Official pricing from vercel.com/ai-gateway/models and GET ai-gateway.vercel.sh/v1/models."
+        },
+        {
           "model": "sakana/fugu-max",
           "pricing_style": "openai",
           "prompt_per_1m": 2.0,
