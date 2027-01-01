@@ -863,9 +863,9 @@
         {
           "model": "gemini-3.6-flash",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.15,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -6821,9 +6821,9 @@
         {
           "model": "gemini-3.6-flash",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.15,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -7139,9 +7139,9 @@
         {
           "model": "gemini-flash-latest",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.15,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -7430,8 +7430,8 @@
         {
           "model": "gemini-3.8-flash-lite-tts",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.5,
-          "completion_per_1m": 6,
+          "prompt_per_1m": 1,
+          "completion_per_1m": 12,
           "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -7441,13 +7441,13 @@
           "context_window": 8192,
           "surface": "audio",
           "output_ceiling": 16384,
-          "audio_out_per_1m": 6
+          "audio_out_per_1m": 12
         },
         {
           "model": "gemini-3.8-flash-tts",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.5,
-          "completion_per_1m": 9,
+          "prompt_per_1m": 1,
+          "completion_per_1m": 18,
           "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -7457,7 +7457,7 @@
           "context_window": 8192,
           "surface": "audio",
           "output_ceiling": 16384,
-          "audio_out_per_1m": 9
+          "audio_out_per_1m": 18
         },
         {
           "model": "gemini-decision-1",
@@ -7498,9 +7498,9 @@
         {
           "model": "gemini-robotics-er-2-preview",
           "pricing_style": "openai",
-          "prompt_per_1m": 1,
-          "completion_per_1m": 5,
-          "cache_read_per_1m": 0.1,
+          "prompt_per_1m": 2,
+          "completion_per_1m": 10,
+          "cache_read_per_1m": 0.2,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -7513,7 +7513,7 @@
           "context_window": 131072,
           "surface": "chat",
           "output_ceiling": 65536,
-          "audio_in_per_1m": 1,
+          "audio_in_per_1m": 2,
           "effort_levels": [
             "minimal",
             "low",
@@ -7524,8 +7524,8 @@
         {
           "model": "gemini-robotics-er-2-streaming-preview",
           "pricing_style": "openai",
-          "prompt_per_1m": 1,
-          "completion_per_1m": 5,
+          "prompt_per_1m": 2,
+          "completion_per_1m": 10,
           "cache_read_per_1m": 0.1,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -7538,7 +7538,7 @@
           "context_window": 131072,
           "surface": "chat",
           "output_ceiling": 65536,
-          "audio_in_per_1m": 1
+          "audio_in_per_1m": 2
         },
         {
           "model": "gemini-omni-1.1-flash",
@@ -25271,9 +25271,9 @@
         {
           "model": "gemini-3.6-flash",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.75,
-          "completion_per_1m": 3.75,
-          "cache_read_per_1m": 0.075,
+          "prompt_per_1m": 1.5,
+          "completion_per_1m": 7.5,
+          "cache_read_per_1m": 0.15,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -25364,8 +25364,8 @@
         {
           "model": "gemini-3.8-flash-lite-tts",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.5,
-          "completion_per_1m": 6,
+          "prompt_per_1m": 1,
+          "completion_per_1m": 12,
           "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -25375,13 +25375,13 @@
           "context_window": 8192,
           "surface": "audio",
           "output_ceiling": 16384,
-          "audio_out_per_1m": 6
+          "audio_out_per_1m": 12
         },
         {
           "model": "gemini-3.8-flash-tts",
           "pricing_style": "openai",
-          "prompt_per_1m": 0.5,
-          "completion_per_1m": 9,
+          "prompt_per_1m": 1,
+          "completion_per_1m": 18,
           "cache_read_per_1m": 0.125,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -25391,7 +25391,7 @@
           "context_window": 8192,
           "surface": "audio",
           "output_ceiling": 16384,
-          "audio_out_per_1m": 9
+          "audio_out_per_1m": 18
         },
         {
           "model": "gemini-4-argon",
@@ -25805,9 +25805,9 @@
         {
           "model": "gemini-robotics-er-2-preview",
           "pricing_style": "openai",
-          "prompt_per_1m": 1,
-          "completion_per_1m": 5,
-          "cache_read_per_1m": 0.1,
+          "prompt_per_1m": 2,
+          "completion_per_1m": 10,
+          "cache_read_per_1m": 0.2,
           "cache_write_per_1m": 0,
           "input_modalities": [
             "text",
@@ -25820,7 +25820,7 @@
           "context_window": 131072,
           "surface": "chat",
           "output_ceiling": 65536,
-          "audio_in_per_1m": 1,
+          "audio_in_per_1m": 2,
           "effort_levels": [
             "minimal",
             "low",
@@ -25831,8 +25831,8 @@
         {
           "model": "gemini-robotics-er-2-streaming-preview",
           "pricing_style": "openai",
-          "prompt_per_1m": 1,
-          "completion_per_1m": 5,
+          "prompt_per_1m": 2,
+          "completion_per_1m": 10,
           "cache_read_per_1m": 0.1,
           "cache_write_per_1m": 0,
           "input_modalities": [
@@ -25845,7 +25845,7 @@
           "context_window": 131072,
           "surface": "chat",
           "output_ceiling": 65536,
-          "audio_in_per_1m": 1
+          "audio_in_per_1m": 2
         },
         {
           "model": "gemma-3-27b-it",
